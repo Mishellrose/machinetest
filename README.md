@@ -86,18 +86,7 @@ curl -X GET "http://localhost:8000/contacts"
 4. Fill in the example data in the request body
 5. Click "Execute"
 
-## Testing
 
-Run the included test script to verify everything works:
-```bash
-python test_api.py
-```
-
-This will test:
-- Health endpoint
-- Contact form submission
-- Getting all contacts
-- Validation with invalid data
 
 ## Best Practices Implemented
 
